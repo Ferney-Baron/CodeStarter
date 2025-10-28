@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MediqApp</string>
+
+    <string-array name="cursos">
+        <item>Introducción a Kotlin</item>
+        <item>Desarrollo Android</item>
+        <item>Java Básico</item>
+    </string-array>
+</resources>
